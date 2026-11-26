@@ -27,6 +27,11 @@ data/
 *.db-wal
 *.db-shm
 
+# 音频/临时文件（TTS 缓存在 data/ 里，根目录下的录音和测试音不要进库）
+*.wav
+*.mp3
+dsh-*
+
 # 系统与编辑器
 Thumbs.db
 .DS_Store
